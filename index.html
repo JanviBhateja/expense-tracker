@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2>Expense Tracker</h2>
+    <h3>Total Expense: ₹<span id="total">0</span></h3>
+
+    <input type="number" id="amount" placeholder="Enter amount">
+    <input type="text" id="category" placeholder="Enter category">
+    <input type="date" id="date">
+
+    <button onclick="handleAddExpense()">Add Expense</button>
+
+    <h3>Expense List</h3>
+    <ul id="expenseList"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
